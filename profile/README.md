@@ -8,4 +8,5 @@ Contributors:
 - Hasna Fadhila
 - Jacob Brown
 - Run Si
+- Jixuan Zhao
 - Jason Stafford
